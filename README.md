@@ -1,5 +1,5 @@
 # rqmcnh-bench
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24991900.svg)](https://doi.org/10.5281/zenodo.24991900)
 Operational falsification benchmark suite and Neurodata Without Borders (NWB 2.x) analysis toolkit accompanying:
 
 > **Falsifying Single-Mode Quantum Computation in Neural Hardware: A Hierarchy of Operational Tests, In-Silico Benchmarks, and Electrosensory Experimental Protocols** (C. Jones, 2026)
