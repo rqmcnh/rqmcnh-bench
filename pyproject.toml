@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rqmcnh-bench"
+version = "0.2.0"
+description = "Sorkin and CbD-KCBS falsification benchmark suite and NWB 2.x toolkit for single-mode QMC in neural hardware."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "matplotlib>=3.6", "h5py>=3.10"]
+
+[project.optional-dependencies]
+nwb = ["pynwb>=2.8"]
+dandi = ["pynwb>=2.8", "dandi>=0.60", "remfile>=0.1.9"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+rqmcnh-bench = "rqmcnh_bench.cli:main"

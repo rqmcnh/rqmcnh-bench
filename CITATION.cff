@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "rqmcnh-bench: Operational Falsification Suite and NWB 2.x Toolkit for Single-Mode Quantum Computation in Neural Hardware"
+version: "0.2.0"
+date-released: "2026-12-08"
+license: "MIT"
+authors:
+  - family-names: "Jones"
+    given-names: "C."
+    orcid: "https://orcid.org/0000-0002-0357-4953"
+keywords:
+  - "single-mode quantum computation"
+  - "Sorkin sum rule"
+  - "Contextuality-by-Default"
+  - "KCBS inequality"
+  - "electrosensory lateral line lobe"
+  - "Neurodata Without Borders"
+  - "computational neuroscience"
+references:
+  - type: article
+    title: "Realizability of the Quantum Model of Computation in Neural Hardware: An Operator-Algebraic Analysis of Cerebellum-like Sensory Pipelines"
+    authors:
+      - family-names: "Jones"
+        given-names: "C."
+        orcid: "https://orcid.org/0000-0002-0357-4953"
+    year: 2026
+    doi: "10.5281/zenodo.24704884"
