@@ -1,6 +1,9 @@
 # rqmcnh-bench
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24991900.svg)](https://doi.org/10.5281/zenodo.24991900)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24991899.svg)](https://doi.org/10.5281/zenodo.24991899)
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24993654.svg)](https://doi.org/10.5281/zenodo.24993654)
 
+Companion software for C. Jones (2026), *Falsifying Single-Mode Quantum Computation in Neural Hardware: A Hierarchy of Operational Tests, In-Silico Benchmarks, and Electrosensory Experimental Protocols*, Zenodo, [doi:10.5281/zenodo.24993654](https://doi.org/10.5281/zenodo.24993654).
 Operational falsification benchmark suite and Neurodata Without Borders (NWB 2.x) analysis toolkit accompanying:
 
 > **Falsifying Single-Mode Quantum Computation in Neural Hardware: A Hierarchy of Operational Tests, In-Silico Benchmarks, and Electrosensory Experimental Protocols** (C. Jones, 2026)
